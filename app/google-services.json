@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "357013422058",
+    "project_id": "eshopapp-73b65",
+    "storage_bucket": "eshopapp-73b65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357013422058:android:9a81f435e63304f1727c93",
+        "android_client_info": {
+          "package_name": "lk.jiat.eshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqxH1r9WXhB4kRQxiXr0LwS0ZV_qhjmeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
